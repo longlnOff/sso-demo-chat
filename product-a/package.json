@@ -1,0 +1,13 @@
+{
+  "name": "product-a",
+  "version": "1.0.0",
+  "description": "SSO Demo Product A",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js",
+    "dev": "node server.js"
+  },
+  "dependencies": {
+    "express": "^4.18.2"
+  }
+}

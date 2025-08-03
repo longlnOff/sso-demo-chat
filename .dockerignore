@@ -1,0 +1,29 @@
+# Git
+.git
+.gitignore
+
+# Documentation
+*.md
+CLAUDE.md
+
+# Environment files
+.env
+.env.local
+.env.example
+
+# Node modules (will be installed in container)
+node_modules
+npm-debug.log*
+
+# Python
+__pycache__
+*.pyc
+*.pyo
+.venv
+
+# IDE
+.vscode
+.idea
+
+# Logs
+*.log
